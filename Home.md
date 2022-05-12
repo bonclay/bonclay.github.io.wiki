@@ -1,10 +1,5 @@
 Welcome to the bonclay.github.io wiki!
 
-3. HashMap ThreadSafe, CuncurruntHashmap thread safe한 이유
-4. Generic 관련... compile time
-5. 추상화 기법
-6. Stream - map, flatmap
-7. Optional
 9. 어노테이션 메소드의 동작 방식
 10. 프록시, AOP
 11. APM, SCOUTER, 앱다이나믹스 툴 JMX port
