@@ -1,7 +1,5 @@
 Welcome to the bonclay.github.io wiki!
 
-
-1. String을 char로 변환시 한글
 3. HashMap ThreadSafe, CuncurruntHashmap thread safe한 이유
 4. Generic 관련... compile time
 5. 추상화 기법
