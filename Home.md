@@ -7,3 +7,7 @@ Welcome to the bonclay.github.io wiki!
 13. JPA 1:N 엔티티 연관관계에 대해
 
 컨테이너 사용하지 않았던 대규모 시스템 https://news.hada.io/topic?id=6240
+
+코드리뷰
+[code_review_pyramid_kor.pdf](https://github.com/bonclay/bonclay.github.io/files/8686845/code_review_pyramid_kor.pdf)
+
